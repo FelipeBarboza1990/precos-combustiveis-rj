@@ -1,0 +1,15 @@
+# Ambiente virtual e cache do Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Arquivos da ANP (cerca de 115 MB): baixe com python -m src.extract
+data/raw/
+
+# Saídas regeneradas pelo pipeline (python -m src.pipeline)
+data/processed/
+data/*.db
+
+# Segredos (o projeto não usa, mas por garantia)
+.env

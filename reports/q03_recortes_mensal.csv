@@ -1,0 +1,175 @@
+mes,recorte,gasolina,coletas
+2024-01,Baixada Fluminense,5.438,308
+2024-01,Capital,5.491,351
+2024-01,Demais municípios,5.787,980
+2024-01,Estado do RJ,5.658,1639
+2024-01,Nova Iguaçu,5.44,70
+2024-02,Baixada Fluminense,5.564,275
+2024-02,Capital,5.625,272
+2024-02,Demais municípios,5.902,838
+2024-02,Estado do RJ,5.78,1385
+2024-02,Nova Iguaçu,5.563,52
+2024-03,Baixada Fluminense,5.563,264
+2024-03,Capital,5.624,269
+2024-03,Demais municípios,5.897,875
+2024-03,Estado do RJ,5.782,1408
+2024-03,Nova Iguaçu,5.572,55
+2024-04,Baixada Fluminense,5.582,312
+2024-04,Capital,5.644,341
+2024-04,Demais municípios,5.914,1010
+2024-04,Estado do RJ,5.796,1663
+2024-04,Nova Iguaçu,5.589,65
+2024-05,Baixada Fluminense,5.605,246
+2024-05,Capital,5.68,267
+2024-05,Demais municípios,5.942,901
+2024-05,Estado do RJ,5.834,1414
+2024-05,Nova Iguaçu,5.609,57
+2024-06,Baixada Fluminense,5.594,224
+2024-06,Capital,5.7,272
+2024-06,Demais municípios,5.953,883
+2024-06,Estado do RJ,5.845,1379
+2024-06,Nova Iguaçu,5.591,55
+2024-07,Baixada Fluminense,5.723,261
+2024-07,Capital,5.862,414
+2024-07,Demais municípios,6.114,901
+2024-07,Estado do RJ,5.983,1576
+2024-07,Nova Iguaçu,5.711,68
+2024-08,Baixada Fluminense,5.773,227
+2024-08,Capital,5.938,327
+2024-08,Demais municípios,6.187,739
+2024-08,Estado do RJ,6.051,1293
+2024-08,Nova Iguaçu,5.762,56
+2024-09,Baixada Fluminense,5.772,259
+2024-09,Capital,5.924,373
+2024-09,Demais municípios,6.175,824
+2024-09,Estado do RJ,6.039,1456
+2024-09,Nova Iguaçu,5.762,65
+2024-10,Baixada Fluminense,5.772,246
+2024-10,Capital,5.95,368
+2024-10,Demais municípios,6.171,730
+2024-10,Estado do RJ,6.037,1344
+2024-10,Nova Iguaçu,5.765,61
+2024-11,Baixada Fluminense,5.795,178
+2024-11,Capital,5.982,334
+2024-11,Demais municípios,6.185,693
+2024-11,Estado do RJ,6.071,1205
+2024-11,Nova Iguaçu,5.788,56
+2024-12,Baixada Fluminense,5.808,213
+2024-12,Capital,5.995,402
+2024-12,Demais municípios,6.168,814
+2024-12,Estado do RJ,6.066,1429
+2024-12,Nova Iguaçu,5.818,70
+2025-01,Baixada Fluminense,5.841,245
+2025-01,Capital,6.023,342
+2025-01,Demais municípios,6.239,780
+2025-01,Estado do RJ,6.114,1367
+2025-01,Nova Iguaçu,5.841,56
+2025-02,Baixada Fluminense,5.976,211
+2025-02,Capital,6.158,330
+2025-02,Demais municípios,6.34,784
+2025-02,Estado do RJ,6.236,1325
+2025-02,Nova Iguaçu,5.997,56
+2025-03,Baixada Fluminense,5.99,263
+2025-03,Capital,6.169,391
+2025-03,Demais municípios,6.324,915
+2025-03,Estado do RJ,6.229,1569
+2025-03,Nova Iguaçu,5.998,70
+2025-04,Baixada Fluminense,5.984,227
+2025-04,Capital,6.163,360
+2025-04,Demais municípios,6.296,844
+2025-04,Estado do RJ,6.213,1431
+2025-04,Nova Iguaçu,5.986,56
+2025-05,Baixada Fluminense,5.974,197
+2025-05,Capital,6.116,325
+2025-05,Demais municípios,6.296,805
+2025-05,Estado do RJ,6.204,1327
+2025-05,Nova Iguaçu,5.987,56
+2025-06,Baixada Fluminense,5.922,213
+2025-06,Capital,6.008,390
+2025-06,Demais municípios,6.236,890
+2025-06,Estado do RJ,6.132,1493
+2025-06,Nova Iguaçu,5.955,70
+2025-07,Baixada Fluminense,5.871,209
+2025-07,Capital,5.998,350
+2025-07,Demais municípios,6.239,735
+2025-07,Estado do RJ,6.114,1294
+2025-07,Nova Iguaçu,5.923,56
+2025-08,Baixada Fluminense,5.867,188
+2025-08,Capital,5.967,329
+2025-08,Demais municípios,6.196,596
+2025-08,Estado do RJ,6.073,1113
+2025-08,Nova Iguaçu,5.906,56
+2025-09,Baixada Fluminense,5.865,277
+2025-09,Capital,5.981,414
+2025-09,Demais municípios,6.174,743
+2025-09,Estado do RJ,6.059,1434
+2025-09,Nova Iguaçu,5.898,70
+2025-10,Baixada Fluminense,5.901,228
+2025-10,Capital,6.018,335
+2025-10,Demais municípios,6.249,713
+2025-10,Estado do RJ,6.126,1276
+2025-10,Nova Iguaçu,5.95,56
+2025-11,Baixada Fluminense,5.899,200
+2025-11,Capital,6.009,335
+2025-11,Demais municípios,6.217,646
+2025-11,Estado do RJ,6.104,1181
+2025-11,Nova Iguaçu,5.971,56
+2025-12,Baixada Fluminense,5.94,191
+2025-12,Capital,6.029,415
+2025-12,Demais municípios,6.199,720
+2025-12,Estado do RJ,6.108,1326
+2025-12,Nova Iguaçu,5.991,70
+2026-01,Baixada Fluminense,6.034,158
+2026-01,Capital,6.149,335
+2026-01,Demais municípios,6.373,716
+2026-01,Estado do RJ,6.266,1209
+2026-01,Nova Iguaçu,6.086,56
+2026-02,Baixada Fluminense,6.02,224
+2026-02,Capital,6.157,333
+2026-02,Demais municípios,6.415,750
+2026-02,Estado do RJ,6.282,1307
+2026-02,Nova Iguaçu,6.069,56
+2026-03,Baixada Fluminense,6.329,256
+2026-03,Capital,6.402,414
+2026-03,Demais municípios,6.675,835
+2026-03,Estado do RJ,6.541,1505
+2026-03,Nova Iguaçu,6.344,69
+2026-04,Baixada Fluminense,6.56,232
+2026-04,Capital,6.618,333
+2026-04,Demais municípios,6.937,741
+2026-04,Estado do RJ,6.789,1306
+2026-04,Nova Iguaçu,6.597,57
+2026-05,Baixada Fluminense,6.459,169
+2026-05,Capital,6.549,329
+2026-05,Demais municípios,6.835,744
+2026-05,Estado do RJ,6.708,1242
+2026-05,Nova Iguaçu,6.527,42
+2026-06,Baixada Fluminense,6.488,220
+2026-06,Capital,6.57,397
+2026-06,Demais municípios,6.829,866
+2026-06,Estado do RJ,6.709,1483
+2026-06,Nova Iguaçu,6.527,66
+2026-07,Baixada Fluminense,6.477,117
+2026-07,Capital,6.539,342
+2026-07,Demais municípios,6.825,828
+2026-07,Estado do RJ,6.718,1287
+2026-07,Nova Iguaçu,6.48,32
+2026-08,Baixada Fluminense,6.424,148
+2026-08,Capital,6.522,393
+2026-08,Demais municípios,6.766,832
+2026-08,Estado do RJ,6.659,1373
+2026-09,Baixada Fluminense,6.464,154
+2026-09,Capital,6.532,345
+2026-09,Demais municípios,6.776,813
+2026-09,Estado do RJ,6.675,1312
+2026-09,Nova Iguaçu,6.434,32
+2026-10,Baixada Fluminense,6.455,235
+2026-10,Capital,6.525,324
+2026-10,Demais municípios,6.759,793
+2026-10,Estado do RJ,6.65,1352
+2026-10,Nova Iguaçu,6.438,69
+2026-11,Baixada Fluminense,6.451,194
+2026-11,Capital,6.498,401
+2026-11,Demais municípios,6.754,845
+2026-11,Estado do RJ,6.642,1440
+2026-11,Nova Iguaçu,6.473,42

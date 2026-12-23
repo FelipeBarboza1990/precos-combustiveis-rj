@@ -1,0 +1,16 @@
+produto,recorte,preco_medio,coletas,diferenca_capital,diferenca_capital_pct
+diesel_s10,Baixada Fluminense,6.789,1686,-0.047,-0.7
+diesel_s10,Nova Iguaçu,6.813,533,-0.023,-0.3
+diesel_s10,Capital,6.836,2226,0.0,0.0
+diesel_s10,Estado do RJ,6.949,10517,0.113,1.7
+diesel_s10,Demais municípios,7.027,6605,0.192,2.8
+etanol,Baixada Fluminense,4.771,2159,-0.068,-1.4
+etanol,Nova Iguaçu,4.833,574,-0.006,-0.1
+etanol,Capital,4.839,3508,0.0,0.0
+etanol,Estado do RJ,4.921,13896,0.082,1.7
+etanol,Demais municípios,4.995,8229,0.156,3.2
+gasolina,Baixada Fluminense,6.34,2298,-0.081,-1.3
+gasolina,Nova Iguaçu,6.342,591,-0.079,-1.2
+gasolina,Capital,6.421,4361,0.0,0.0
+gasolina,Estado do RJ,6.565,16142,0.144,2.2
+gasolina,Demais municípios,6.686,9483,0.265,4.1

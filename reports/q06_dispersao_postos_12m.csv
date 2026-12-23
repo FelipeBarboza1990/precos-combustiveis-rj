@@ -1,0 +1,27 @@
+nome,recorte,semanas,postos_por_semana,diferenca_media,diferenca_media_pct,maior_diferenca
+Rio de Janeiro,Capital,53,82.3,1.741,27.3,2.35
+Resende,Demais municípios,52,8.0,0.688,10.7,1.01
+São Gonçalo,Demais municípios,52,17.0,0.687,10.8,1.9
+Maricá,Demais municípios,47,8.0,0.644,9.9,0.85
+Duque de Caxias,Baixada Fluminense,34,16.8,0.558,8.7,1.02
+Rio Bonito,Demais municípios,44,6.4,0.51,7.9,0.79
+Nova Friburgo,Demais municípios,51,10.8,0.508,7.4,0.8
+Araruama,Demais municípios,51,7.0,0.5,7.4,1.1
+Santo Antônio de Pádua,Demais municípios,53,9.9,0.487,7.4,1.14
+Nova Iguaçu,Baixada Fluminense,42,14.0,0.468,7.4,0.74
+Belford Roxo,Baixada Fluminense,45,7.9,0.455,7.2,0.73
+Niterói,Demais municípios,51,16.7,0.448,7.0,1.05
+Barra Mansa,Demais municípios,53,10.0,0.424,6.4,0.7
+Itaboraí,Demais municípios,53,9.5,0.399,6.3,0.83
+Angra dos Reis,Demais municípios,51,8.0,0.394,5.6,1.1
+São João de Meriti,Baixada Fluminense,45,9.7,0.366,5.8,0.7
+Saquarema,Demais municípios,48,7.0,0.31,4.6,0.7
+Barra do Piraí,Demais municípios,41,7.5,0.295,4.3,1.3
+Macaé,Demais municípios,47,8.1,0.294,4.4,0.44
+Volta Redonda,Demais municípios,53,11.0,0.285,4.2,0.6
+Nilópolis,Baixada Fluminense,44,7.6,0.256,4.0,0.94
+Itaperuna,Demais municípios,38,5.8,0.236,3.4,0.4
+Três Rios,Demais municípios,36,6.5,0.231,3.3,0.6
+Valença,Demais municípios,39,7.5,0.222,3.3,0.58
+Cabo Frio,Demais municípios,53,8.0,0.185,2.7,0.5
+Petrópolis,Demais municípios,46,13.8,0.162,2.3,0.79
