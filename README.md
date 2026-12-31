@@ -1,5 +1,7 @@
 # Preços de combustíveis no RJ
 
+[![Testes](https://github.com/FelipeBarboza1990/precos-combustiveis-rj/actions/workflows/tests.yml/badge.svg)](https://github.com/FelipeBarboza1990/precos-combustiveis-rj/actions/workflows/tests.yml)
+
 Pipeline de dados que baixa o levantamento semanal de preços da ANP (Agência Nacional do Petróleo), fica só com os postos do estado do Rio de Janeiro, limpa os dados, carrega em SQLite e responde perguntas sobre gasolina, etanol e diesel S10 de jan/2024 a nov/2026, com um recorte para Nova Iguaçu e a Baixada Fluminense.
 
 **Problema.** A ANP publica os preços de cada posto pesquisado no país, coleta por coleta, em arquivos semestrais (ZIP) e mensais (CSV) com nomes que mudam de um mês para o outro. Os preços vêm com vírgula decimal, o CNPJ aparece com e sem pontuação dependendo do arquivo, o município vem em maiúsculas e sem acento, e um dos arquivos termina com 9.114 linhas vazias. Do jeito que vem, não dá para responder perguntas simples, como "a gasolina na Baixada é mais barata que na capital?" ou "em quantas semanas valeu a pena abastecer com etanol?". Este projeto transforma esses arquivos em um banco consultável e em respostas com números.
